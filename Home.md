@@ -30,9 +30,9 @@ Github Page : [Github Page](https://github.com/mitoconcrete/waiting-catch-projec
 - 리뷰어 중 모든 리뷰어의  `Approve` 를 받아야 `Merge pull request` 를 할 수 있습니다.
 - 모든 PR은 Github Action의 CI/CD를 통과하고 통과가 되어야 `Merge pull request` 된다.
 <br>
-
-상세 API 스펙 바로가기
-[고객 API 명세서](https://docs.google.com/spreadsheets/d/1Hhjp6eKlJxv6ZLsFz1xe50t-xMe478o5_Je7RIvn1YA/edit#gid=0) : 고객에 관한 API
-[판매자 API 명세서](https://docs.google.com/spreadsheets/d/1Hhjp6eKlJxv6ZLsFz1xe50t-xMe478o5_Je7RIvn1YA/edit#gid=787721886) : 판매자에 관한 API
-[관리자 API 명세서](https://docs.google.com/spreadsheets/d/1Hhjp6eKlJxv6ZLsFz1xe50t-xMe478o5_Je7RIvn1YA/edit#gid=1180646390) : 관리자에 관한 API
+<br>
+### :diamond_shape_with_a_dot_inside: 상세 API 스펙 바로가기<br>
+[고객 API 명세서](https://docs.google.com/spreadsheets/d/1Hhjp6eKlJxv6ZLsFz1xe50t-xMe478o5_Je7RIvn1YA/edit#gid=0) : 고객에 관한 API<br>
+[판매자 API 명세서](https://docs.google.com/spreadsheets/d/1Hhjp6eKlJxv6ZLsFz1xe50t-xMe478o5_Je7RIvn1YA/edit#gid=787721886) : 판매자에 관한 API<br>
+[관리자 API 명세서](https://docs.google.com/spreadsheets/d/1Hhjp6eKlJxv6ZLsFz1xe50t-xMe478o5_Je7RIvn1YA/edit#gid=1180646390) : 관리자에 관한 API<br>
 
