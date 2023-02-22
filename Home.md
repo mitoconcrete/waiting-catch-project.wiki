@@ -40,6 +40,3 @@ commit 을 할 때마다 Jenkins CI가 자동으로 실행되며 단위테스트
 [이슈해결을 정리한 테크블로그 Posts by 이지은(Jane)](https://github.com/f-lab-edu/event-recommender-festa/wiki/%EC%9D%B4%EC%8A%88%ED%95%B4%EA%B2%B0-%EB%B8%94%EB%A1%9C%EA%B7%B8-Posts-by-%EC%9D%B4%EC%A7%80%EC%9D%80(Jane))
 [이슈해결을 정리한 테크블로그 Posts by 최윤정(Yo0oN)](https://github.com/f-lab-edu/event-recommender-festa/wiki/%EC%9D%B4%EC%8A%88%ED%95%B4%EA%B2%B0-%EB%B8%94%EB%A1%9C%EA%B7%B8-Posts-by-%EC%B5%9C%EC%9C%A4%EC%A0%95(Yo0oN))
 
-Jenkins 주소
-Jane096's Jenkins : http://34.64.107.105:8081/
-Yo0oN's Jenkins : http://34.64.243.124:8082/
