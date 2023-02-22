@@ -21,22 +21,18 @@ Kakao Oven 을 이용한 프로토타입 : [화면 디자인 바로가기](https
 ![FinalProject](https://user-images.githubusercontent.com/83831110/220526975-21451a53-93f4-4911-9b31-37e8a65a10da.png)
 
 
+### :diamond_shape_with_a_dot_inside: PR 규칙
 
-## PR 및 github 규칙<br>
-
-신규개발 건은 develop 을 base로 feature/#이슈번호 의 브랜치명으로 생성 후 작업합니다.
-현재 개발 진행 중이라면 In Progress 라벨을 달고, 코드리뷰가 필요한 경우 Asking for Review 라벨을 답니다. 리뷰 후 리팩토링이 필요하다면 추가로 refactoring 라벨을 달아 진행합니다.
-모든 PR은 반드시 지정한 리뷰어에게 코드리뷰를 받아야만 합니다.
-리뷰어 중 1명 이상의 Approve 를 받아야 Merge pull request 를 할 수 있습니다.
-commit 을 할 때마다 Jenkins CI가 자동으로 실행되며 단위테스트, 통합테스트에 모두 통과되어야 Merge pull request가 가능합니다.
+- 브랜치는 develop을 기반으로 생성하고, 도메인 단위로 생성하고 PR을 요청합니다. feature/도메인명 (영어로)<br>
+- [Github Project](https://github.com/users/mitoconcrete/projects/6/views/1)를 사용 : New: 새로운기능, Ready: 만들어야하는 기능, In progress: 만들고 있는 기능,<br> In review: 리뷰 중인 기능, Done: 끝난기능 으로 나누어 분업화 한다.
+- commit은 C/R/U/D 기능단위로 묶고 [커밋분류] #이슈번호 커밋메시지 형식으로 만든다. ex:[feat] #1 로그인 기능을 추가합니다.
+- 모든 PR은 반드시 지정한 리뷰어에게 코드리뷰를 받아야만 합니다. 
+- 리뷰어 중 모든 리뷰어의  `Approve` 를 받아야 `Merge pull request` 를 할 수 있습니다.
+- 모든 PR은 Github Action의 CI/CD를 통과하고 통과가 되어야 `Merge pull request` 된다.
+<br>
 
 상세 API 스펙 바로가기
-[MemberAPI](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-01.MemberAPI) : 회원관리, 로그인에 관한 API
-[EventAPI](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-02.EventAPI): 이벤트 관리에 관한 API
-
-이슈해결 Posting
-프로젝트를 진행하면서 부딪힌 이슈와 그에 따른 문제해결방식을 정리한 테크블로그 입니다.
-
-[이슈해결을 정리한 테크블로그 Posts by 이지은(Jane)](https://github.com/f-lab-edu/event-recommender-festa/wiki/%EC%9D%B4%EC%8A%88%ED%95%B4%EA%B2%B0-%EB%B8%94%EB%A1%9C%EA%B7%B8-Posts-by-%EC%9D%B4%EC%A7%80%EC%9D%80(Jane))
-[이슈해결을 정리한 테크블로그 Posts by 최윤정(Yo0oN)](https://github.com/f-lab-edu/event-recommender-festa/wiki/%EC%9D%B4%EC%8A%88%ED%95%B4%EA%B2%B0-%EB%B8%94%EB%A1%9C%EA%B7%B8-Posts-by-%EC%B5%9C%EC%9C%A4%EC%A0%95(Yo0oN))
+[고객 API 명세서](https://docs.google.com/spreadsheets/d/1Hhjp6eKlJxv6ZLsFz1xe50t-xMe478o5_Je7RIvn1YA/edit#gid=0) : 고객에 관한 API
+[판매자 API 명세서](https://docs.google.com/spreadsheets/d/1Hhjp6eKlJxv6ZLsFz1xe50t-xMe478o5_Je7RIvn1YA/edit#gid=787721886) : 판매자에 관한 API
+[관리자 API 명세서](https://docs.google.com/spreadsheets/d/1Hhjp6eKlJxv6ZLsFz1xe50t-xMe478o5_Je7RIvn1YA/edit#gid=1180646390) : 관리자에 관한 API
 
