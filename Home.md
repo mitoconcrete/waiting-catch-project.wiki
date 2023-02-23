@@ -18,7 +18,7 @@ Github Page : [Github Page](https://github.com/mitoconcrete/waiting-catch-projec
 <br>
 
 ## DB ERD<br>
-![FinalProject](https://user-images.githubusercontent.com/83831110/220526975-21451a53-93f4-4911-9b31-37e8a65a10da.png)
+![DB ERD](https://user-images.githubusercontent.com/117354616/220829422-36962cd6-57e0-4029-8d1e-25c6c5c63ece.png)
 
 
 ### :diamond_shape_with_a_dot_inside: PR 규칙
